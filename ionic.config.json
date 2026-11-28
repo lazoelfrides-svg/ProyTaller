@@ -1,0 +1,7 @@
+{
+  "name": "biblioteca-movil",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

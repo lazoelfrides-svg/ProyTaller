@@ -1,0 +1,33 @@
+<ion-header class="login-header">
+  <ion-toolbar>
+    <div class="login-toolbar-inner">
+      <img src="assets/library-logo.png" alt="Biblioteca" width="150" height="40">
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="login-content">
+  <main class="login-wrap">
+    <h1>Inicia sesión</h1>
+    
+    <form (ngSubmit)="ingresar()">
+
+      <ion-item class="login-field" lines="none">
+        <ion-label position="stacked">Login</ion-label>
+        <ion-input name="usuario" [(ngModel)]="usuario" autocomplete="username" placeholder="Ingrese login"></ion-input>
+      </ion-item>
+
+      <ion-item class="login-field" lines="none">
+        <ion-label position="stacked">Password</ion-label>
+        <ion-input name="clave" [(ngModel)]="clave" type="password" autocomplete="current-password" placeholder="Ingrese su password"></ion-input>
+      </ion-item>
+
+      @if (error) { <ion-note color="danger" class="login-error">{{ error }}</ion-note> }
+      <ion-button type="submit" expand="block" class="login-button" [disabled]="cargando">
+        {{ cargando ? 'Ingresando…' : 'Ingresar' }}
+      </ion-button>
+
+    </form>
+    
+  </main>
+</ion-content>

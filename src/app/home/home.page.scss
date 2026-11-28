@@ -1,0 +1,41 @@
+:host { --brand:#465fff; --ink:#1d2939; --paper:#f9fafb; display:block; font-family:Outfit,system-ui,-apple-system,"Segoe UI",sans-serif; }
+.app-header ion-toolbar { --background:#fff; --border-width:0; }
+.toolbar-inner { display:flex; align-items:center; justify-content:space-between; max-width:760px; min-height:62px; margin:auto; padding:0 22px; }
+.brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; }
+.brand-logo { display:block; width:150px; height:40px; object-fit:contain; object-position:left center; }
+.account-button { --color:var(--brand); font-weight:600; }
+.loans-content { --background:var(--paper); }
+.page-shell { max-width:760px; margin:auto; padding:0 20px 25px; }
+.welcome-block { padding:43px 0 30px; }
+.eyebrow { margin:0 0 9px; color:#465fff; font-size:10px; font-weight:700; letter-spacing:1.2px; }
+h1 { margin:0; color:var(--ink); font-family:inherit; font-size:clamp(30px,7vw,38px); font-weight:650; line-height:1.15; letter-spacing:-.7px; }
+h1 span { color:#465fff; }
+.welcome-copy { max-width:490px; margin:12px 0 0; color:#667085; font-size:14px; line-height:1.55; }
+.loans-section { padding:25px 0 24px; border-top:1px solid #e4e7ec; }
+.section-heading { display:flex; align-items:end; justify-content:space-between; gap:12px; margin-bottom:17px; }
+.section-heading .eyebrow { margin-bottom:6px; }
+.section-actions { display:flex; align-items:center; gap:10px; }
+.section-actions ion-button { --color:var(--brand); --border-color:#d0d5dd; margin:0; font-size:11px; }
+h2 { margin:0; color:var(--ink); font-family:inherit; font-size:20px; font-weight:600; letter-spacing:-.2px; }
+.result-count { padding-bottom:3px; color:#879188; font-size:11px; white-space:nowrap; }
+.loan-list { display:grid; gap:14px; }
+.loan-card { overflow:hidden; border:1px solid #e4e7ec; border-radius:12px; background:#fff; box-shadow:0 1px 2px rgb(16 24 40 / 4%); }
+.loan-card-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 15px; border-bottom:1px solid #eaecf0; background:#fff; }
+.loan-label { color:#667085; font-size:10px; font-weight:600; letter-spacing:.45px; text-transform:uppercase; }
+.loan-card-heading h3 { margin:2px 0 0; color:var(--ink); font-size:16px; font-weight:650; }
+.loan-status { padding:4px 9px; border-radius:999px; background:#ecfdf3; color:#027a48; font-size:10px; font-weight:600; white-space:nowrap; }
+.loan-status.inactive { background:#f2f4f7; color:#667085; }
+.loan-data-table,.books-table { width:100%; border-collapse:collapse; text-align:left; font-size:12px; }
+.loan-data-table th,.loan-data-table td,.books-table td { padding:9px 15px; border-bottom:1px solid #f2f4f7; vertical-align:top; }
+.loan-data-table th { width:38%; color:#667085; font-weight:500; }
+.loan-data-table td,.books-table td { color:#344054; }
+.books-section { padding-top:11px; }
+.books-section h4 { margin:0; padding:0 15px 7px; color:#667085; font-size:10px; font-weight:650; letter-spacing:.45px; text-transform:uppercase; }
+.books-table tr:last-child td { border-bottom:0; }
+.books-table td { position:relative; padding-left:30px; }
+.books-table td::before { position:absolute; left:16px; color:var(--brand); content:'•'; }
+.books-table .empty-row { color:#667085; }
+.loading-state { display:flex; align-items:center; justify-content:center; gap:10px; min-height:170px; color:#667085; font-size:12px; }.loading-state ion-spinner { color:var(--brand); }
+.empty-state { padding:39px 18px; border:1px solid #e4e7ec; border-radius:12px; background:#fff; text-align:center; }.empty-icon { color:#465fff; font-size:25px; }.empty-state h3 { margin:10px 0 5px; color:var(--ink); font-size:16px; font-weight:600; }.empty-state p { max-width:320px; margin:0 auto 13px; color:#667085; font-size:12px; line-height:1.55; }.empty-state ion-button { --color:var(--brand); --border-color:#d0d5dd; font-size:11px; }
+.page-footer { display:flex; justify-content:space-between; gap:10px; padding:12px 0; border-top:1px solid #e4e7ec; color:#667085; font-size:10px; }
+@media (max-width:390px) { .page-shell { padding-right:15px; padding-left:15px; }.loan-data-table th,.loan-data-table td,.books-table td { padding-top:8px; padding-bottom:8px; } }
